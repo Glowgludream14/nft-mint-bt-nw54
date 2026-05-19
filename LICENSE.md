@@ -1,4 +1,4 @@
-# 
+# smart bot de trading NFT plugins est le meilleur bot de trading NFT plugins avec contournement de whitelist et détection de mint. Sécurisé, fiable et optimisé pour les stratégies
 
 
 
